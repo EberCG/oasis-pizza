@@ -1,0 +1,2859 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oasis Pizza · Río Blanco, Ver. | Pide en 1 minuto</title>
+  <meta name="description"
+    content="Oasis Pizza en Río Blanco, Veracruz. Especialidades al 2x1 todos los días, paquetes con refresco y servicio a domicilio gratis. Pide directo por WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Zilla+Slab:wght@600;700&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #fdfcf9;
+      --bg-elevated: #ffffff;
+      --bg-subtle: #f5f0e8;
+      --bg-chip: #efe8dc;
+      --ink: #201613;
+      --ink-muted: #665650;
+      --red: #c1271b;
+      --red-hover: #a51f15;
+      --red-soft: rgba(193, 39, 27, 0.1);
+      --amber: #e39a1e;
+      --amber-soft: rgba(227, 154, 30, 0.16);
+      --whatsapp: #1faa55;
+      --whatsapp-hover: #188f46;
+      --border: rgba(32, 22, 19, 0.11);
+      --shadow-card: 0 10px 28px rgba(32, 22, 19, 0.07), 0 2px 6px rgba(32, 22, 19, 0.04);
+      --shadow-float: 0 16px 40px rgba(32, 22, 19, 0.22);
+      --radius-card: 18px;
+      --radius-pill: 999px;
+      --max-w: 1180px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #15100e;
+        --bg-elevated: #201815;
+        --bg-subtle: #2a201c;
+        --bg-chip: #332622;
+        --ink: #f8f4ed;
+        --ink-muted: #bdaea6;
+        --red: #d9382c;
+        --red-hover: #c1271b;
+        --red-soft: rgba(217, 56, 44, 0.18);
+        --amber: #eab338;
+        --amber-soft: rgba(234, 179, 56, 0.18);
+        --whatsapp: #22b85d;
+        --whatsapp-hover: #1faa55;
+        --border: rgba(248, 244, 237, 0.12);
+        --shadow-card: 0 12px 30px rgba(0, 0, 0, 0.36), 0 2px 8px rgba(0, 0, 0, 0.24);
+        --shadow-float: 0 18px 44px rgba(0, 0, 0, 0.55);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'Public Sans', system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 104px;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    .serif-title {
+      font-family: 'Zilla Slab', Georgia, serif;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* Top Brand Bar */
+    .topbar {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-elevated);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--amber);
+      background: #000;
+    }
+
+    .brand-name {
+      font-family: 'Zilla Slab', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+    }
+
+    .brand-loc {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      display: block;
+    }
+
+    .topbar-contact {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    .topbar-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 11px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-subtle);
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.8rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 24px 0 20px;
+    }
+
+    .hero-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: calc(var(--radius-card) + 4px);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    .hero-content {
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      align-self: flex-start;
+      background: var(--amber-soft);
+      color: var(--ink);
+      border: 1px solid rgba(227, 154, 30, 0.4);
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .hero-title {
+      font-size: clamp(2.1rem, 5vw, 3.2rem);
+      color: var(--ink);
+    }
+
+    .hero-title span {
+      color: var(--red);
+    }
+
+    .hero-lead {
+      font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .hero-sub {
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+      max-width: 52ch;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 2px;
+    }
+
+    .meta-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 12px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      font-size: 0.83rem;
+      font-weight: 600;
+    }
+
+    .meta-chip.highlight {
+      background: rgba(31, 170, 85, 0.12);
+      border-color: rgba(31, 170, 85, 0.3);
+      color: var(--whatsapp);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--red);
+      color: #fff;
+      font-weight: 700;
+      padding: 12px 20px;
+      border-radius: var(--radius-pill);
+      text-decoration: none;
+      transition: background 0.18s ease, transform 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--red-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--bg-subtle);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      font-weight: 600;
+      padding: 12px 18px;
+      border-radius: var(--radius-pill);
+      text-decoration: none;
+      transition: background 0.18s ease;
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-chip);
+    }
+
+    .hero-media {
+      position: relative;
+      min-height: 250px;
+      background: #1c120f;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      max-height: 410px;
+      object-fit: cover;
+    }
+
+    /* Sticky Category & Search Bar */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: color-mix(in srgb, var(--bg) 90%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 0;
+      margin-bottom: 20px;
+    }
+
+    .sticky-nav-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cat-tabs {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-bottom: 2px;
+    }
+
+    .cat-tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .cat-btn {
+      flex: 0 0 auto;
+      padding: 8px 16px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      transition: all 0.16s ease;
+    }
+
+    .cat-btn:hover {
+      color: var(--ink);
+      border-color: var(--ink-muted);
+    }
+
+    .cat-btn.active {
+      background: var(--red);
+      border-color: var(--red);
+      color: #fff;
+    }
+
+    .search-box {
+      position: relative;
+      width: 100%;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 10px 36px 10px 38px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--ink);
+      font-size: 0.92rem;
+      outline: none;
+      transition: border-color 0.16s ease;
+    }
+
+    .search-box input:focus {
+      border-color: var(--red);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 13px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 0.95rem;
+      pointer-events: none;
+      opacity: 0.65;
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--bg-chip);
+      font-size: 0.8rem;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .search-clear.visible {
+      display: inline-flex;
+    }
+
+    /* Main Layout (Menu + Desktop Cart Sidebar) */
+    .shop-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 26px;
+      align-items: start;
+    }
+
+    .section-block {
+      margin-bottom: 30px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-size: 1.6rem;
+    }
+
+    .section-tag {
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: var(--red-soft);
+      color: var(--red);
+    }
+
+    /* Product Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .pizza-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s ease;
+    }
+
+    .pizza-card:hover {
+      transform: translateY(-2px);
+    }
+
+    .card-media {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      background: #1b1310;
+      overflow: hidden;
+    }
+
+    .card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .pizza-card:hover .card-media img {
+      transform: scale(1.03);
+    }
+
+    .card-ribbon {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: rgba(32, 22, 19, 0.86);
+      color: #fff;
+      backdrop-filter: blur(4px);
+    }
+
+    .card-ribbon.promo {
+      background: var(--amber);
+      color: #201613;
+    }
+
+    .card-ribbon.two-for-one {
+      background: var(--red);
+      color: #fff;
+    }
+
+    .card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      flex: 1;
+    }
+
+    .card-title-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .card-title {
+      font-size: 1.24rem;
+      font-weight: 700;
+    }
+
+    .card-ingredients {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* 4 Size Selector */
+    .size-selector {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px;
+      margin-top: 2px;
+    }
+
+    .size-opt {
+      text-align: left;
+      padding: 7px 9px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      transition: all 0.14s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+
+    .size-opt:hover {
+      border-color: var(--red);
+    }
+
+    .size-opt.selected {
+      background: var(--red-soft);
+      border-color: var(--red);
+      box-shadow: inset 0 0 0 1px var(--red);
+    }
+
+    .size-opt-name {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--ink);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .size-opt-spec {
+      font-size: 0.7rem;
+      color: var(--ink-muted);
+    }
+
+    .fixed-spec-box {
+      padding: 9px 11px;
+      border-radius: 11px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      line-height: 1.35;
+    }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .card-price {
+      font-family: 'Zilla Slab', serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .card-price small {
+      font-family: 'Public Sans', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-left: 2px;
+    }
+
+    .btn-add {
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      background: var(--red);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.9rem;
+      transition: background 0.16s ease, transform 0.12s ease;
+    }
+
+    .btn-add:hover {
+      background: var(--red-hover);
+    }
+
+    .btn-add:active {
+      transform: scale(0.97);
+    }
+
+    .btn-add.added {
+      background: var(--whatsapp);
+    }
+
+    /* Compact List for Extras & Bebidas */
+    .compact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .compact-item {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+      padding: 13px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .compact-info {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .compact-name {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--ink);
+    }
+
+    .compact-desc {
+      font-size: 0.83rem;
+      color: var(--ink-muted);
+    }
+
+    .compact-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .compact-price {
+      font-family: 'Zilla Slab', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    .btn-plus {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--red);
+      color: #fff;
+      font-size: 1.3rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+      transition: background 0.15s ease, transform 0.12s ease;
+    }
+
+    .btn-plus:hover {
+      background: var(--red-hover);
+    }
+
+    .btn-plus.added {
+      background: var(--whatsapp);
+    }
+
+    .info-notice {
+      background: var(--bg-elevated);
+      border: 1px dashed var(--amber);
+      border-radius: var(--radius-card);
+      padding: 15px 18px;
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .empty-results {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      padding: 28px 20px;
+      text-align: center;
+      color: var(--ink-muted);
+      display: none;
+    }
+
+    /* Cart Panel (Desktop Sidebar & Mobile Drawer) */
+    .cart-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 10, 8, 0.58);
+      z-index: 85;
+      display: none;
+    }
+
+    .cart-backdrop.open {
+      display: block;
+    }
+
+    .cart-aside {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+      padding: 18px;
+      overscroll-behavior: contain;
+      scrollbar-width: thin;
+      scrollbar-color: var(--ink-muted) transparent;
+    }
+
+    .cart-aside::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    .cart-aside::-webkit-scrollbar-thumb {
+      background: rgba(102, 86, 80, 0.35);
+      border-radius: 999px;
+    }
+
+    @media (max-width: 1023px) {
+      .cart-aside {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        max-height: 88vh;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+        z-index: 90;
+        border-radius: 22px 22px 0 0;
+        box-shadow: var(--shadow-float);
+        transform: translateY(105%);
+        transition: transform 0.25s cubic-bezier(0.2, 0.9, 0.2, 1);
+      }
+
+      .cart-aside.open {
+        transform: translateY(0);
+      }
+    }
+
+    .cart-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .cart-title {
+      font-size: 1.4rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .cart-count-badge {
+      background: var(--red);
+      color: #fff;
+      font-family: 'Public Sans', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: var(--radius-pill);
+    }
+
+    .cart-close-mobile {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--bg-subtle);
+      font-size: 1.1rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    @media (min-width: 1024px) {
+      .cart-close-mobile {
+        display: none;
+      }
+    }
+
+    /* Free Delivery Progress Bar */
+    .shipping-progress-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+    }
+
+    .shipping-progress-label {
+      font-size: 0.81rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 7px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-chip);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--whatsapp);
+      border-radius: var(--radius-pill);
+      transition: width 0.3s ease;
+    }
+
+    /* Cart Items */
+    .cart-items {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .cart-empty {
+      text-align: center;
+      padding: 20px 10px;
+      color: var(--ink-muted);
+      font-size: 0.9rem;
+      background: var(--bg-subtle);
+      border-radius: 13px;
+    }
+
+    .cart-row {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      padding: 10px 12px;
+      border-radius: 13px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+    }
+
+    .cart-row-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .cart-item-name {
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+
+    .cart-item-size {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+    }
+
+    .cart-item-subtotal {
+      font-weight: 700;
+      font-size: 0.94rem;
+      white-space: nowrap;
+    }
+
+    .cart-row-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .qty-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-pill);
+      padding: 2px 6px;
+    }
+
+    .qty-btn {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      font-weight: 700;
+      font-size: 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .qty-btn:hover {
+      background: var(--bg-subtle);
+    }
+
+    .qty-val {
+      font-size: 0.86rem;
+      font-weight: 700;
+      min-width: 18px;
+      text-align: center;
+    }
+
+    .btn-remove {
+      font-size: 0.78rem;
+      color: var(--red);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    /* Totals */
+    .cart-totals {
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 11px 0;
+      margin-bottom: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 0.9rem;
+    }
+
+    .totals-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .totals-line.grand {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+
+    .free-tag {
+      color: var(--whatsapp);
+      font-weight: 700;
+    }
+
+    /* Checkout Form */
+    .checkout-form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .form-label {
+      font-size: 0.79rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .segmented {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      background: var(--bg-subtle);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .seg-btn {
+      padding: 8px 10px;
+      border-radius: 9px;
+      font-size: 0.83rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+      transition: all 0.14s ease;
+    }
+
+    .seg-btn.active {
+      background: var(--bg-elevated);
+      color: var(--ink);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    .input-field {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      color: var(--ink);
+      font-size: 0.9rem;
+      outline: none;
+    }
+
+    .input-field:focus {
+      border-color: var(--red);
+      background: var(--bg-elevated);
+    }
+
+    .pickup-note {
+      font-size: 0.81rem;
+      padding: 9px 11px;
+      border-radius: 11px;
+      background: var(--amber-soft);
+      color: var(--ink);
+      display: none;
+    }
+
+    .form-error {
+      font-size: 0.8rem;
+      color: var(--red);
+      font-weight: 600;
+      display: none;
+    }
+
+    .btn-whatsapp {
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: var(--radius-pill);
+      background: var(--whatsapp);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.96rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 4px;
+      transition: background 0.16s ease, opacity 0.16s ease;
+    }
+
+    .btn-whatsapp:hover:not(:disabled) {
+      background: var(--whatsapp-hover);
+    }
+
+    .btn-whatsapp:disabled {
+      opacity: 0.48;
+      cursor: not-allowed;
+    }
+
+    /* Footer */
+    .site-footer {
+      margin-top: 40px;
+      padding: 24px 0 28px;
+      border-top: 1px solid var(--border);
+      color: var(--ink-muted);
+      font-size: 0.86rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      text-align: center;
+    }
+
+    /* Mobile Floating Cart Button (Left/Center, leaving room for Right Stacked Bubbles) */
+    .mobile-cart-bar {
+      position: fixed;
+      bottom: 16px;
+      left: 16px;
+      right: 84px;
+      z-index: 70;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+
+    .mobile-cart-btn {
+      pointer-events: auto;
+      width: 100%;
+      max-width: 340px;
+      height: 56px;
+      padding: 0 16px;
+      border-radius: var(--radius-pill);
+      background: var(--ink);
+      color: var(--bg);
+      box-shadow: var(--shadow-float);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+
+    .mobile-cart-total {
+      background: var(--amber);
+      color: #201613;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      font-size: 0.83rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* CAMBIO 1: Floating Assistant Bubble (Bottom Right, 56px, Red, 🍕) */
+    .fab-assistant {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: #c1271b;
+      color: #fff;
+      font-size: 1.55rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-float);
+      z-index: 80;
+      transition: transform 0.16s ease, background 0.16s ease;
+    }
+
+    .fab-assistant:hover {
+      transform: scale(1.06);
+      background: var(--red-hover);
+    }
+
+    .assistant-panel {
+      position: fixed;
+      right: 16px;
+      bottom: 150px;
+      width: 340px;
+      max-width: calc(100vw - 32px);
+      max-height: calc(100vh - 166px);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-float);
+      z-index: 95;
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .assistant-panel.open {
+      display: flex;
+      animation: popUp 0.18s ease-out;
+    }
+
+    @keyframes popUp {
+      from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.98);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .panel-top {
+      background: var(--red);
+      color: #fff;
+      padding: 13px 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .panel-top.tracker-head {
+      background: var(--ink);
+      color: var(--bg);
+    }
+
+    .panel-top-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+
+    .panel-close {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.18);
+      color: inherit;
+      font-weight: 700;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .panel-close:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    .chat-messages {
+      padding: 14px;
+      max-height: 250px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      background: var(--bg);
+    }
+
+    .chat-bubble {
+      padding: 10px 13px;
+      border-radius: 14px;
+      font-size: 0.85rem;
+      line-height: 1.45;
+      max-width: 90%;
+    }
+
+    .chat-bubble.bot {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      align-self: flex-start;
+      border-bottom-left-radius: 4px;
+    }
+
+    .chat-bubble.user {
+      background: var(--red);
+      color: #fff;
+      align-self: flex-end;
+      border-bottom-right-radius: 4px;
+      font-weight: 600;
+    }
+
+    .chat-bubble.typing {
+      font-style: italic;
+      color: var(--ink-muted);
+    }
+
+    .faq-chips {
+      padding: 11px 13px 13px;
+      border-top: 1px solid var(--border);
+      background: var(--bg-elevated);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .faq-chip {
+      padding: 6px 11px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      font-size: 0.77rem;
+      font-weight: 600;
+      color: var(--ink);
+      text-align: left;
+      transition: all 0.14s ease;
+    }
+
+    .faq-chip:hover {
+      border-color: var(--red);
+      background: var(--red-soft);
+    }
+
+    /* CAMBIO 2: Floating Order Tracker Bubble (Above Assistant Bubble on Bottom Right, 56px) */
+    .fab-tracker {
+      position: fixed;
+      right: 16px;
+      bottom: 84px;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: var(--amber);
+      color: #201613;
+      font-size: 1.45rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-float);
+      z-index: 80;
+      transition: transform 0.16s ease;
+    }
+
+    .fab-tracker:hover {
+      transform: scale(1.06);
+    }
+
+    .fab-tracker-dot {
+      position: absolute;
+      top: 3px;
+      right: 3px;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: var(--whatsapp);
+      border: 2px solid var(--bg-elevated);
+      display: none;
+    }
+
+    .fab-tracker-dot.active {
+      display: block;
+    }
+
+    .tracker-panel {
+      position: fixed;
+      right: 16px;
+      bottom: 150px;
+      width: 340px;
+      max-width: calc(100vw - 32px);
+      max-height: calc(100vh - 166px);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-float);
+      z-index: 95;
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    @media (min-width: 520px) {
+
+      .assistant-panel,
+      .tracker-panel {
+        right: 84px;
+        bottom: 16px;
+        max-height: calc(100vh - 36px);
+      }
+    }
+
+    .tracker-panel.open {
+      display: flex;
+      animation: popUp 0.18s ease-out;
+    }
+
+    .tracker-body {
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      max-height: 70vh;
+      overflow-y: auto;
+    }
+
+    .tracker-eta-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 11px 13px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .eta-label {
+      font-size: 0.77rem;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+
+    .eta-value {
+      font-family: 'Zilla Slab', serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--red);
+    }
+
+    .eta-value.arrived {
+      color: var(--whatsapp);
+    }
+
+    .tracker-order-summary {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      background: var(--bg-subtle);
+      padding: 9px 12px;
+      border-radius: 11px;
+      line-height: 1.4;
+    }
+
+    .tracker-steps {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .tracker-step {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    .step-bullet {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 2px solid var(--border);
+      background: var(--bg-subtle);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.74rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .tracker-step.done {
+      color: var(--ink);
+    }
+
+    .tracker-step.done .step-bullet {
+      background: var(--whatsapp);
+      border-color: var(--whatsapp);
+      color: #fff;
+    }
+
+    .tracker-step.current {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .tracker-step.current .step-bullet {
+      background: var(--amber);
+      border-color: var(--amber);
+      color: #201613;
+    }
+
+    .btn-simulate {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: var(--radius-pill);
+      background: var(--amber);
+      color: #201613;
+      font-weight: 700;
+      font-size: 0.87rem;
+      transition: opacity 0.15s ease;
+    }
+
+    .btn-simulate:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    /* Responsive Breakpoints */
+    @media (min-width: 640px) {
+      .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .compact-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .sticky-nav-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .search-box {
+        max-width: 290px;
+      }
+    }
+
+    @media (min-width: 860px) {
+      .hero-card {
+        grid-template-columns: 1.08fr 0.92fr;
+      }
+
+      .hero-content {
+        padding: 34px 32px;
+      }
+
+      .hero-media img {
+        max-height: none;
+      }
+    }
+
+    .cart-submit-sticky {
+      position: sticky;
+      bottom: -18px;
+      margin: 4px -18px -18px;
+      padding: 10px 18px 14px;
+      background: var(--bg-elevated);
+      border-top: 1px solid var(--border);
+      z-index: 2;
+    }
+
+    @media (min-width: 1024px) {
+      body {
+        padding-bottom: 48px;
+      }
+
+      .shop-layout {
+        grid-template-columns: minmax(0, 1fr) 355px;
+      }
+
+      .cart-aside {
+        position: sticky;
+        top: 76px;
+        max-height: calc(100vh - 92px);
+        overflow-y: auto;
+      }
+
+      .mobile-cart-bar {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Topbar con datos reales de Oasis Pizza -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="brand">
+        <img src="assets/LOGO.jpg" alt="Logo Oasis Pizza" class="brand-logo" />
+        <div>
+          <span class="brand-name">Oasis Pizza</span>
+          <span class="brand-loc">Calle Constitución esq. Hidalgo #16-B, Col. Modelo, Río Blanco, Ver.</span>
+        </div>
+      </a>
+      <div class="topbar-contact">
+        <a class="topbar-pill" href="https://wa.me/5212941169216" target="_blank" rel="noopener">💬 WhatsApp: 294 116
+          9216</a>
+        <a class="topbar-pill" href="tel:2723718636">📞 Fijo: 272 371 8636</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-card">
+        <div class="hero-content">
+          <span class="hero-badge">🔥 2x1 en Pizzas Todos los Días · Servicio de mesa y domicilio</span>
+          <h1 class="hero-title"><span>Oasis</span> Pizza</h1>
+          <p class="hero-lead">Pide en 1 minuto, sin esperar respuesta</p>
+          <p class="hero-sub">
+            Elige tus especialidades al 2x1 todos los días o arma tu paquete con refresco y envíalo listo directo a
+            nuestro WhatsApp en Río Blanco, Veracruz.
+          </p>
+          <div class="hero-meta">
+            <span class="meta-chip">🕛 Todos los días: 12:00 PM a 10:30 PM</span>
+            <span class="meta-chip">⏱️ Entrega: 60 min aprox.</span>
+            <span class="meta-chip highlight">🛵 Servicio a domicilio GRATIS</span>
+          </div>
+          <div class="hero-actions">
+            <a href="#menu-principal" class="btn-primary">🍕 Armar mi pedido</a>
+            <a href="#seccion-especiales" class="btn-secondary" onclick="setCategory('Especiales')">✨ Ver paquetes y
+              promos</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/hero.jpg" alt="Pizza recién horneada de Oasis Pizza" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky Category Bar + Search -->
+  <nav class="sticky-nav" aria-label="Categorías del menú">
+    <div class="container sticky-nav-inner">
+      <div class="cat-tabs" id="categoryTabs">
+        <button type="button" class="cat-btn active" data-cat="Todas">Todas</button>
+        <button type="button" class="cat-btn" data-cat="Favoritas">Favoritas</button>
+        <button type="button" class="cat-btn" data-cat="Especiales">Especiales</button>
+        <button type="button" class="cat-btn" data-cat="Extras">Extras</button>
+        <button type="button" class="cat-btn" data-cat="Bebidas">Bebidas</button>
+      </div>
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="search" id="searchInput" placeholder="Buscar por nombre o ingrediente..."
+          aria-label="Buscar en el menú" />
+        <button type="button" class="search-clear" id="searchClear" aria-label="Limpiar búsqueda">✕</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content: Menu + Sidebar Cart -->
+  <main class="container" id="menu-principal">
+    <div class="shop-layout">
+
+      <!-- Left Column: Menu Sections -->
+      <div id="menuColumn">
+
+        <!-- Pizzas Favoritas -->
+        <section class="section-block" id="seccion-favoritas">
+          <div class="section-head">
+            <h2 class="section-title">Pizzas Favoritas</h2>
+            <span class="section-tag">2x1 Todos los días</span>
+          </div>
+          <div class="cards-grid" id="gridFavoritas"></div>
+        </section>
+
+        <!-- Especiales y Paquetes -->
+        <section class="section-block" id="seccion-especiales">
+          <div class="section-head">
+            <h2 class="section-title">Especialidades de la Casa y Paquetes</h2>
+            <span class="section-tag">2x1 y Promos con Refresco</span>
+          </div>
+          <div class="cards-grid" id="gridEspeciales"></div>
+        </section>
+
+        <!-- Extras (Espaguetis reales del menú) -->
+        <section class="section-block" id="seccion-extras">
+          <div class="section-head">
+            <h2 class="section-title">Extras · Espagueti</h2>
+            <span class="section-tag">Horneados al momento</span>
+          </div>
+          <div class="compact-grid" id="listExtras"></div>
+        </section>
+
+        <!-- Bebidas -->
+        <section class="section-block" id="seccion-bebidas">
+          <div class="section-head">
+            <h2 class="section-title">Bebidas</h2>
+            <span class="section-tag">Refrescos en paquetes</span>
+          </div>
+          <div id="listBebidas"></div>
+        </section>
+
+        <div class="empty-results" id="emptyResults">
+          <p>No encontramos productos que coincidan con tu búsqueda.</p>
+        </div>
+
+      </div>
+
+      <!-- Right Column: Cart & Checkout -->
+      <aside class="cart-aside" id="cartAside" aria-label="Tu pedido">
+        <div class="cart-header">
+          <h2 class="cart-title">
+            Tu pedido
+            <span class="cart-count-badge" id="cartCountBadge">0</span>
+          </h2>
+          <button type="button" class="cart-close-mobile" id="closeCartMobile" aria-label="Cerrar carrito">✕</button>
+        </div>
+
+        <!-- Barra de progreso a envío gratis -->
+        <div class="shipping-progress-box">
+          <div class="shipping-progress-label" id="shippingProgressText">
+            🛵 ¡Servicio a domicilio GRATIS en Oasis Pizza!
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="shippingProgressBar"></div>
+          </div>
+        </div>
+
+        <!-- Lista de ítems del carrito -->
+        <div class="cart-items" id="cartItemsContainer"></div>
+
+        <!-- Subtotal / Envío / Total -->
+        <div class="cart-totals">
+          <div class="totals-line">
+            <span>Subtotal</span>
+            <span id="subtotalText">$0</span>
+          </div>
+          <div class="totals-line">
+            <span>Envío</span>
+            <span class="free-tag" id="shippingText">Gratis ($0)</span>
+          </div>
+          <div class="totals-line grand">
+            <span>Total</span>
+            <span id="totalText">$0</span>
+          </div>
+        </div>
+
+        <!-- Checkout -->
+        <form class="checkout-form" id="checkoutForm" onsubmit="return false;">
+          <div>
+            <span class="form-label">Tipo de entrega</span>
+            <div class="segmented" id="deliveryModeGroup">
+              <button type="button" class="seg-btn active" data-delivery="A domicilio">🛵 A domicilio</button>
+              <button type="button" class="seg-btn" data-delivery="Paso a recoger">🏪 Paso a recoger</button>
+            </div>
+          </div>
+
+          <div>
+            <label class="form-label" for="clientName">Tu nombre</label>
+            <input class="input-field" type="text" id="clientName" placeholder="Ej. María López" autocomplete="name" />
+          </div>
+
+          <div id="addressGroup">
+            <label class="form-label" for="clientAddress">Dirección de entrega</label>
+            <input class="input-field" type="text" id="clientAddress" placeholder="Calle, número, colonia y referencia"
+              autocomplete="street-address" />
+          </div>
+
+          <div class="pickup-note" id="pickupNote">
+            📍 Recoge en sucursal: <strong>Calle Constitución esq. Hidalgo #16-B, Col. Modelo, Río Blanco, Ver.</strong>
+          </div>
+
+          <div>
+            <label class="form-label" for="orderNotes">2ª pizza del 2x1 / Especialidades del paquete (opcional)</label>
+            <input class="input-field" type="text" id="orderNotes"
+              placeholder="Ej. 2da pizza Hawaiana, o sabores de Mega Oasis" />
+          </div>
+
+          <div>
+            <label class="form-label" for="paymentMethod">Método de pago</label>
+            <select class="input-field" id="paymentMethod">
+              <option value="Efectivo">Efectivo</option>
+              <option value="Tarjeta al entregar">Tarjeta al entregar</option>
+              <option value="Transferencia">Transferencia</option>
+            </select>
+          </div>
+
+          <div class="cart-submit-sticky">
+            <p class="form-error" id="checkoutError" style="margin-bottom:6px;"></p>
+            <button type="button" class="btn-whatsapp" id="sendWhatsappBtn" disabled>
+              <span>📲 Enviar pedido por WhatsApp</span>
+            </button>
+          </div>
+        </form>
+      </aside>
+
+    </div>
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <strong>Oasis Pizza · Río Blanco, Veracruz</strong>
+      <span>Calle Constitución esquina Hidalgo, Col. Modelo #16-B · Servicio de mesa y servicio a domicilio
+        GRATIS</span>
+      <span>Abierto todos los días de 12:00 PM a 10:30 PM · WhatsApp: 294 116 9216 · Tel. fijo: 272 371 8636</span>
+    </div>
+  </footer>
+
+  <!-- Botón flotante móvil "Ver mi pedido" -->
+  <div class="mobile-cart-bar">
+    <button type="button" class="mobile-cart-btn" id="openCartMobile">
+      <span id="mobileCartLabel">Ver mi pedido (0)</span>
+      <span class="mobile-cart-total" id="mobileCartTotal">$0</span>
+    </button>
+  </div>
+
+  <!-- CAMBIO 2: Burbuja Flotante Izquierda - Seguimiento de Pedido -->
+  <button type="button" class="fab-tracker" id="fabTracker" aria-label="Seguimiento de pedido"
+    title="Seguimiento de mi pedido">
+    🛵
+    <span class="fab-tracker-dot" id="trackerDot"></span>
+  </button>
+
+  <section class="tracker-panel" id="trackerPanel" aria-label="Panel de seguimiento de pedido">
+    <div class="panel-top tracker-head">
+      <div class="panel-top-title">
+        <span>🛵</span>
+        <span>Seguimiento de tu pedido</span>
+      </div>
+      <button type="button" class="panel-close" id="closeTrackerBtn" aria-label="Cerrar seguimiento">✕</button>
+    </div>
+    <div class="tracker-body">
+      <div class="tracker-eta-card">
+        <div>
+          <div class="eta-label">Tiempo estimado (ETA)</div>
+          <div style="font-size:0.78rem; color:var(--ink-muted);" id="trackerStageSubtitle">Etapa 1 de 5 · Recibido
+          </div>
+        </div>
+        <div class="eta-value" id="trackerEtaValue">60 min</div>
+      </div>
+
+      <div class="tracker-order-summary" id="trackerOrderSummary">
+        Aún no has enviado tu pedido por WhatsApp. Arma tu carrito o usa "Simular avance" para probar el rastreo.
+      </div>
+
+      <ul class="tracker-steps" id="trackerStepsList">
+        <!-- Se renderiza dinámicamente -->
+      </ul>
+
+      <button type="button" class="btn-simulate" id="simulateAdvanceBtn">
+        ▶ Simular avance (cada 5s)
+      </button>
+    </div>
+  </section>
+
+  <!-- CAMBIO 1: Burbuja Flotante Derecha - Asistente Oasis Pizza -->
+  <button type="button" class="fab-assistant" id="fabAssistant" aria-label="Abrir asistente de Oasis Pizza"
+    title="Preguntas frecuentes">
+    🍕
+  </button>
+
+  <section class="assistant-panel" id="assistantPanel" aria-label="Asistente de Oasis Pizza">
+    <div class="panel-top">
+      <div class="panel-top-title">
+        <span>🍕</span>
+        <span>Asistente Oasis Pizza</span>
+      </div>
+      <button type="button" class="panel-close" id="closeAssistantBtn" aria-label="Cerrar asistente">✕</button>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+      <div class="chat-bubble bot">
+        ¡Hola! 👋 Bienvenido a <strong>Oasis Pizza</strong>. Toca cualquiera de las preguntas frecuentes y te respondo
+        al instante:
+      </div>
+    </div>
+    <div class="faq-chips" id="faqChips">
+      <button type="button" class="faq-chip" data-faq="entrega">⏱️ Tiempo de entrega</button>
+      <button type="button" class="faq-chip" data-faq="promo">🔥 Promociones</button>
+      <button type="button" class="faq-chip" data-faq="familiar">🍕 Precio Familiar</button>
+      <button type="button" class="faq-chip" data-faq="envio">🛵 Costo de envío</button>
+      <button type="button" class="faq-chip" data-faq="horario">🕛 Horario</button>
+    </div>
+  </section>
+
+  <script>
+    // =========================================================
+    // CONFIGURACIÓN Y DATOS REALES EXTRAÍDOS DE LAS IMÁGENES
+    // =========================================================
+    // Número de WhatsApp para pedidos: 294 116 9216 (del menú original: 5212721028738)
+    const WHATSAPP_NUMBER = "5212941169216";
+
+    const DATOS_NEGOCIO = {
+      nombre: "Oasis Pizza",
+      horario: "Abierto todos los días de 12:00 PM a 10:30 PM",
+      tiempoEntrega: "60 min aprox.",
+      direccion: "Calle Constitución esquina Hidalgo, Col. Modelo #16-B, Río Blanco, Ver.",
+      telefonoFijo: "272 371 8636",
+      whatsappVisible: "294 116 9216",
+      costoEnvio: 0 // "Servicio a domicilio GRATIS" en promo.jpg y 2x1.jpg
+    };
+
+    // Precios reales por tamaño en especialidades.jpg
+    const TAMANOS_PIZZA = [
+      { key: "Chica", label: "Chica", spec: "25 cm · 4 rebanadas", price: 195 },
+      { key: "Mediana", label: "Mediana", spec: "30 cm · 8 rebanadas", price: 278 },
+      { key: "Grande", label: "Grande", spec: "35 cm · 8 rebanadas", price: 342 },
+      { key: "Familiar", label: "Familiar", spec: "40 cm · 12 rebanadas", price: 389 }
+    ];
+
+    // 19 Especialidades reales (2x1 Todos los días) + 7 Paquetes/Promociones reales
+    const PRODUCTOS_TARJETAS = [
+      // --- FAVORITAS (Especialidades clásicas del menú real) ---
+      {
+        id: "peperoni",
+        nombre: "Peperoni",
+        ingredientes: "Mezcla de quesos y peperoni",
+        categoria: "Favoritas",
+        foto: "assets/peperoni.jpg",
+        etiqueta: "2x1 Todos los días",
+        tipoEtiqueta: "two-for-one",
+        tieneTamanos: true
+      },
+      {
+        id: "pastor",
+        nombre: "Pastor",
+        ingredientes: "Carne al pastor, piña, cebolla y jalapeños",
+        categoria: "Favoritas",
+        foto: "assets/pastor.jpg",
+        etiqueta: "2x1 Todos los días",
+        tipoEtiqueta: "two-for-one",
+        tieneTamanos: true
+      },
+      {
+        id: "carnes-frias",
+        nombre: "Carnes Frías",
+        ingredientes: "Pierna, salchicha, tocino, lomo y peperoni",
+        categoria: "Favoritas",
+        foto: "assets/carnes-frias.jpg",
+        etiqueta: "2x1 Todos los días",
+        tipoEtiqueta: "two-for-one",
+        tieneTamanos: true
+      },
+      {
+        id: "hawaiana-tradicional",
+        nombre: "Hawaiana Tradicional",
+        ingredientes: "Jamón, piña y tocino",
+        categoria: "Favoritas",
+        foto: "assets/hawaiana-tradicional.jpg",
+        etiqueta: "2x1 Todos los días",
+        tipoEtiqueta: "two-for-one",
+        tieneTamanos: true
+      },
+      {
+        id: "hawaiana-internacional",
+        nombre: "Hawaiana Internacional",
+        ingredientes: "Jamón, piña y cereza",
+        categoria: "Favoritas",
+        foto: "assets/hawaiana-internacional.jpg",
+        etiqueta: "2x1 Todos los días",
+        tipoEtiqueta: "two-for-one",
+        tieneTamanos: true
+      },
+      {
+        id: "mexicana",
+        nombre: "Mexicana",
+        ingredientes: "Pierna, pollo, jalapeños y aguacate",
+        categoria: "Favoritas",
+        foto: "assets/mexicana.jpg",
+        etiqueta: "2x1 Todos los días",
+        tipoEtiqueta: "two-for-one",
+        tieneTamanos: true
+      },
+      {
+        id: "combinada-especial",
+        nombre: "Combinada Especial",
+        ingredientes: "Jamón, salami, champiñones, pimiento verde, cebolla, peperoni y chorizo",
+        categoria: "Favoritas",
+        foto: "assets/combinada-especial.jpg",
+        etiqueta: "2x1 Todos los días",
+        tipoEtiqueta: "two-for-one",
+        tieneTamanos: true
+      },
+      {
+        id: "clasica",
+        nombre: "Clásica",
+        ingredientes: "Champiñones, pimiento verde y peperoni",
+        categoria: "Favoritas",
+        foto: "assets/clasica.jpg",
+        etiqueta: "2x1 Todos los días",
+        tipoEtiqueta: "two-for-one",
+        tieneTamanos: true
+      },
+      {
+        id: "suprema",
+        nombre: "Suprema",
+        ingredientes: "Salchicha, pimiento verde, cebolla y tocino",
+        categoria: "Favoritas",
+        foto: "assets/suprema.jpg",
+        etiqueta: "2x1 Todos los días",
+        tipoEtiqueta: "two-for-one",
+        tieneTamanos: true
+      },
+
+      // --- ESPECIALES: Paquetes y Promociones Reales de las Imágenes ---
+      {
+        id: "promo-del-dia",
+        nombre: "Promo del Día",
+        ingredientes: "Pizza mediana + orilla rellena de queso + Pepsi de 1.5 L",
+        categoria: "Especiales",
+        foto: "assets/promo-del-dia.jpg",
+        etiqueta: "Promo del Día",
+        tipoEtiqueta: "promo",
+        tieneTamanos: false,
+        presentacion: "Mediana con orilla de queso + Pepsi 1.5 L",
+        precioFijo: 184
+      },
+      {
+        id: "pizza-grande-1-ingrediente",
+        nombre: "Pizza Grande 1 Ingrediente + Orilla Rellena",
+        ingredientes: "Salami, pepperoni, jamón, champiñones, salchicha, chorizo o queso + Pepsi de 1.5 L",
+        categoria: "Especiales",
+        foto: "assets/pizza-grande-1-ingrediente.jpg",
+        etiqueta: "Incluye Pepsi 1.5 L",
+        tipoEtiqueta: "promo",
+        tieneTamanos: false,
+        presentacion: "Grande (1 ingrediente) + orilla rellena de queso + Pepsi 1.5 L",
+        precioFijo: 229
+      },
+      {
+        id: "promocion-4-familiar",
+        nombre: "Promoción 4 · 1 Pizza Familiar",
+        ingredientes: "Orilla rellena de queso crema y cubierta de ajonjolí, 1 a 2 especialidades a elegir",
+        categoria: "Especiales",
+        foto: "assets/promocion-4-pizza-familiar.jpg",
+        etiqueta: "Paquete · No aplica 2x1",
+        tipoEtiqueta: "promo",
+        tieneTamanos: false,
+        presentacion: "Familiar con orilla de queso crema y ajonjolí (1 a 2 especialidades)",
+        precioFijo: 249
+      },
+      {
+        id: "pizza-de-corazon",
+        nombre: "Pizza de Corazón",
+        ingredientes: "Especialidad a elegir + Refresco de 2 Lts.",
+        categoria: "Especiales",
+        foto: "assets/pizza-de-corazon.jpg",
+        etiqueta: "Paquete · No aplica 2x1",
+        tipoEtiqueta: "promo",
+        tieneTamanos: false,
+        presentacion: "Pizza forma de corazón (1 especialidad) + Refresco 2 Lts.",
+        precioFijo: 259
+      },
+      {
+        id: "promocion-3-pizza-barra",
+        nombre: "Promoción 3 · Pizza Barra",
+        ingredientes: "Rellena de queso crema y cubierta de ajonjolí, 1 a 2 especialidades + Refresco de 2 Lts.",
+        categoria: "Especiales",
+        foto: "assets/promocion-3-pizza-barra.jpg",
+        etiqueta: "Paquete · No aplica 2x1",
+        tipoEtiqueta: "promo",
+        tieneTamanos: false,
+        presentacion: "Pizza Barra orilla queso crema y ajonjolí + Refresco 2 Lts.",
+        precioFijo: 269
+      },
+      {
+        id: "promocion-2-grandes",
+        nombre: "Promoción 2 · 2 Pizzas Grandes",
+        ingredientes: "2 Pizzas Grandes Hawaianas o Peperoni + Refresco de 2 Lts.",
+        categoria: "Especiales",
+        foto: "assets/promocion-2-pizzas-grandes.jpg",
+        etiqueta: "Paquete 2 Grandes",
+        tipoEtiqueta: "promo",
+        tieneTamanos: false,
+        presentacion: "2 Pizzas Grandes (Hawaianas o Peperoni) + Refresco 2 Lts.",
+        precioFijo: 329
+      },
+      {
+        id: "mega-oasis",
+        nombre: "Mega Oasis",
+        ingredientes: "Pizza Rectangular 1 a 4 Especialidades, orilla de queso crema y ajonjolí + 1 Refresco de 2 Lts.",
+        categoria: "Especiales",
+        foto: "assets/mega-oasis.jpg",
+        etiqueta: "Paquete · No aplica 2x1",
+        tipoEtiqueta: "promo",
+        tieneTamanos: false,
+        presentacion: "Rectangular (1 a 4 especialidades) orilla queso crema + Refresco 2 Lts.",
+        precioFijo: 389
+      },
+
+      // --- ESPECIALES: Resto de las 19 Especialidades 2x1 del menú real ---
+      {
+        id: "hawaiana-especial",
+        nombre: "Hawaiana Especial",
+        ingredientes: "Jamón, piña, cereza y durazno",
+        categoria: "Especiales",
+        foto: "assets/hawaiana-especial.jpg",
+        etiqueta: "2x1 Todos los días",
+        tipoEtiqueta: "two-for-one",
+        tieneTamanos: true
+      },
+      {
+        id: "maxima",
+        nombre: "Máxima",
+        ingredientes: "Champiñón, pollo, rajas, peperoni",
+        categoria: "Especiales",
+        foto: "assets/maxima.jpg",
+        etiqueta: "2x1 Todos los días",
+        tipoEtiqueta: "two-for-one",
+        tieneTamanos: true
+      },
+      {
+        id: "veracruzana",
+        nombre: "Veracruzana",
+        ingredientes: "Atún, champiñones, cebolla, jalapeño y aguacate",
+        categoria: "Especiales",
+        foto: "assets/veracruzana.jpg",
+        etiqueta: "2x1 Todos los días",
+        tipoEtiqueta: "two-for-one",
+        tieneTamanos: true
+      },
+      {
+        id: "azteca",
+        nombre: "Azteca",
+        ingredientes: "Frijoles refritos, jalapeños, chorizo y aguacate",
+        categoria: "Especiales",
+        foto: "assets/azteca.jpg",
+        etiqueta: "2x1 Todos los días",
+        tipoEtiqueta: "two-for-one",
+        tieneTamanos: true
+      },
+      {
+        id: "chorimania",
+        nombre: "Chorimanía",
+        ingredientes: "Champiñones, piña, aceitunas y chorizo",
+        categoria: "Especiales",
+        foto: "assets/chorimania.jpg",
+        etiqueta: "2x1 Todos los días",
+        tipoEtiqueta: "two-for-one",
+        tieneTamanos: true
+      },
+      {
+        id: "oriental",
+        nombre: "Oriental",
+        ingredientes: "Champiñones y pollo",
+        categoria: "Especiales",
+        foto: "assets/oriental.jpg",
+        etiqueta: "2x1 Todos los días",
+        tipoEtiqueta: "two-for-one",
+        tieneTamanos: true
+      },
+      {
+        id: "cubana",
+        nombre: "Cubana",
+        ingredientes: "Atún, jalapeños, pierna, jitomate, tocino y aguacate",
+        categoria: "Especiales",
+        foto: "assets/cubana.jpg",
+        etiqueta: "2x1 Todos los días",
+        tipoEtiqueta: "two-for-one",
+        tieneTamanos: true
+      },
+      {
+        id: "super-clasica",
+        nombre: "Súper Clásica",
+        ingredientes: "Champiñones, salami, jalapeños y tocino",
+        categoria: "Especiales",
+        foto: "assets/super-clasica.jpg",
+        etiqueta: "2x1 Todos los días",
+        tipoEtiqueta: "two-for-one",
+        tieneTamanos: true
+      },
+      {
+        id: "campestre",
+        nombre: "Campestre",
+        ingredientes: "Elote, cebolla, jalapeños y pollo",
+        categoria: "Especiales",
+        foto: "assets/campestre.jpg",
+        etiqueta: "2x1 Todos los días",
+        tipoEtiqueta: "two-for-one",
+        tieneTamanos: true
+      },
+      {
+        id: "palomitas-de-pollo",
+        nombre: "Palomitas de Pollo",
+        ingredientes: "Boneless crunch y extra queso",
+        categoria: "Especiales",
+        foto: "assets/palomitas-de-pollo.jpg",
+        etiqueta: "2x1 Todos los días",
+        tipoEtiqueta: "two-for-one",
+        tieneTamanos: true
+      }
+    ];
+
+    // Extras reales de especialidades.jpg (Sección ESPAGUETI)
+    const EXTRAS_MENU = [
+      {
+        id: "espagueti-gratinado",
+        nombre: "Espagueti Gratinado",
+        descripcion: "Jamón, tocino, crema, mantequilla y queso",
+        tamaño: "Orden",
+        precio: 130
+      },
+      {
+        id: "espagueti-bolonesa",
+        nombre: "Espagueti a la Boloñesa",
+        descripcion: "Carne molida, salsa de tomate, mantequilla y queso",
+        tamaño: "Orden",
+        precio: 160
+      }
+    ];
+
+    // En las imágenes adjuntas no vienen precios de bebidas individuales (solo incluidas en paquetes).
+    // Se deja vacío para no inventar precios; si agregas bebidas individuales, se pintan con botón "+".
+    const BEBIDAS_MENU = [];
+
+    // =========================================================
+    // ESTADO DE LA APLICACIÓN
+    // =========================================================
+    const selectedSizes = {}; // Por defecto "Grande" ($342) en todas las pizzas de 4 tamaños
+    PRODUCTOS_TARJETAS.forEach((p) => {
+      if (p.tieneTamanos) selectedSizes[p.id] = "Grande";
+    });
+
+    let activeCategory = "Todas";
+    let searchQuery = "";
+    let deliveryMode = "A domicilio";
+    let cart = [];
+
+    // Estado del rastreador (Cambio 2)
+    const TRACKER_STAGES = [
+      "Recibido",
+      "Preparando",
+      "En el horno",
+      "En camino",
+      "Entregado"
+    ];
+    let trackerIndex = 0;
+    let trackerEta = 60; // Tiempo estimado inicial: 60 min aprox. (resta 8 min por etapa hasta "¡Ya llegó!")
+    let trackerInterval = null;
+
+    // =========================================================
+    // UTILIDADES Y RENDERIZADO DEL MENÚ
+    // =========================================================
+    function normalizeText(str) {
+      return (str || "")
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "");
+    }
+
+    function formatMXN(amount) {
+      return "$" + Number(amount).toLocaleString("es-MX");
+    }
+
+    function getSizeObj(sizeKey) {
+      return TAMANOS_PIZZA.find((s) => s.key === sizeKey) || TAMANOS_PIZZA[2];
+    }
+
+    function createCardHTML(item) {
+      const currentSizeKey = selectedSizes[item.id] || "Grande";
+      const currentSize = getSizeObj(currentSizeKey);
+      const priceToShow = item.tieneTamanos ? currentSize.price : item.precioFijo;
+
+      let selectorHTML = "";
+      if (item.tieneTamanos) {
+        const buttons = TAMANOS_PIZZA.map((sz) => {
+          const isSelected = sz.key === currentSizeKey ? "selected" : "";
+          return `
+            <button type="button" class="size-opt ${isSelected}" data-action="select-size" data-id="${item.id}" data-size="${sz.key}">
+              <span class="size-opt-name">
+                <span>${sz.label}</span>
+                <span>${formatMXN(sz.price)}</span>
+              </span>
+              <span class="size-opt-spec">${sz.spec}</span>
+            </button>
+          `;
+        }).join("");
+        selectorHTML = `<div class="size-selector" role="radiogroup" aria-label="Tamaño de ${item.nombre}">${buttons}</div>`;
+      } else {
+        selectorHTML = `<div class="fixed-spec-box">📦 ${item.presentacion}</div>`;
+      }
+
+      return `
+        <article class="pizza-card" data-product-id="${item.id}">
+          <div class="card-media">
+            <img src="${item.foto}" alt="${item.nombre} - Oasis Pizza" loading="lazy" />
+            <span class="card-ribbon ${item.tipoEtiqueta}">${item.etiqueta}</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3 class="card-title">${item.nombre}</h3>
+            </div>
+            <p class="card-ingredients" title="${item.ingredientes}">${item.ingredientes}</p>
+            ${selectorHTML}
+            <div class="card-footer">
+              <div class="card-price" id="price-${item.id}">${formatMXN(priceToShow)} <small>MXN</small></div>
+              <button type="button" class="btn-add" data-action="add-card" data-id="${item.id}">Agregar</button>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function createCompactItemHTML(item, type) {
+      return `
+        <div class="compact-item">
+          <div class="compact-info">
+            <div class="compact-name">${item.nombre}</div>
+            <div class="compact-desc">${item.descripcion}</div>
+          </div>
+          <div class="compact-right">
+            <span class="compact-price">${formatMXN(item.precio)}</span>
+            <button type="button" class="btn-plus" data-action="add-compact" data-type="${type}" data-id="${item.id}" aria-label="Agregar ${item.nombre}">+</button>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderMenu() {
+      const q = normalizeText(searchQuery.trim());
+
+      const matchQuery = (title, desc) => {
+        if (!q) return true;
+        return normalizeText(title).includes(q) || normalizeText(desc).includes(q);
+      };
+
+      const showFavoritas = activeCategory === "Todas" || activeCategory === "Favoritas";
+      const showEspeciales = activeCategory === "Todas" || activeCategory === "Especiales";
+      const showExtras = activeCategory === "Todas" || activeCategory === "Extras";
+      const showBebidas = activeCategory === "Todas" || activeCategory === "Bebidas";
+
+      const favItems = PRODUCTOS_TARJETAS.filter(
+        (p) => p.categoria === "Favoritas" && matchQuery(p.nombre, p.ingredientes)
+      );
+      const espItems = PRODUCTOS_TARJETAS.filter(
+        (p) => p.categoria === "Especiales" && matchQuery(p.nombre, p.ingredientes)
+      );
+      const extItems = EXTRAS_MENU.filter((e) => matchQuery(e.nombre, e.descripcion));
+      const bebItems = BEBIDAS_MENU.filter((b) => matchQuery(b.nombre, b.descripcion));
+
+      const secFav = document.getElementById("seccion-favoritas");
+      const secEsp = document.getElementById("seccion-especiales");
+      const secExt = document.getElementById("seccion-extras");
+      const secBeb = document.getElementById("seccion-bebidas");
+
+      document.getElementById("gridFavoritas").innerHTML = favItems.map(createCardHTML).join("");
+      secFav.style.display = showFavoritas && favItems.length > 0 ? "block" : "none";
+
+      document.getElementById("gridEspeciales").innerHTML = espItems.map(createCardHTML).join("");
+      secEsp.style.display = showEspeciales && espItems.length > 0 ? "block" : "none";
+
+      document.getElementById("listExtras").innerHTML = extItems
+        .map((item) => createCompactItemHTML(item, "extra"))
+        .join("");
+      secExt.style.display = showExtras && extItems.length > 0 ? "block" : "none";
+
+      const bebidasContainer = document.getElementById("listBebidas");
+      if (BEBIDAS_MENU.length > 0) {
+        bebidasContainer.className = "compact-grid";
+        bebidasContainer.innerHTML = bebItems
+          .map((item) => createCompactItemHTML(item, "bebida"))
+          .join("");
+        secBeb.style.display = showBebidas && bebItems.length > 0 ? "block" : "none";
+      } else {
+        bebidasContainer.className = "";
+        const matchesRefresco = !q || normalizeText("refresco pepsi fanta 2 lts 1.5 litros bebida").includes(q);
+        bebidasContainer.innerHTML = `
+          <div class="info-notice">
+            <span>🥤</span>
+            <div>
+              <strong>Refrescos de 2 Lts. y Pepsi de 1.5 L incluidos en Paquetes:</strong>
+              En el menú actual los refrescos vienen incluidos dentro de los paquetes (<em>Promo del Día $184, Grande 1 Ingrediente $229, Pizza de Corazón $259, Pizza Barra $269, 2 Grandes $329 y Mega Oasis $389</em>). Si deseas solicitar alguna bebida adicional, anótala en las indicaciones al enviar tu WhatsApp.
+            </div>
+          </div>
+        `;
+        secBeb.style.display = showBebidas && matchesRefresco ? "block" : "none";
+      }
+
+      const anyVisible =
+        secFav.style.display !== "none" ||
+        secEsp.style.display !== "none" ||
+        secExt.style.display !== "none" ||
+        secBeb.style.display !== "none";
+
+      document.getElementById("emptyResults").style.display = anyVisible ? "none" : "block";
+    }
+
+    function setCategory(cat) {
+      activeCategory = cat;
+      document.querySelectorAll(".cat-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.cat === cat);
+      });
+      renderMenu();
+    }
+
+    // =========================================================
+    // CARRITO Y CHECKOUT A WHATSAPP
+    // =========================================================
+    function addToCart({ key, nombre, tamano, precio }) {
+      const existing = cart.find((item) => item.key === key);
+      if (existing) {
+        existing.cantidad += 1;
+      } else {
+        cart.push({ key, nombre, tamano, precio, cantidad: 1 });
+      }
+      renderCart();
+    }
+
+    function changeQty(key, delta) {
+      const idx = cart.findIndex((i) => i.key === key);
+      if (idx === -1) return;
+      cart[idx].cantidad += delta;
+      if (cart[idx].cantidad <= 0) {
+        cart.splice(idx, 1);
+      }
+      renderCart();
+    }
+
+    function removeItem(key) {
+      cart = cart.filter((i) => i.key !== key);
+      renderCart();
+    }
+
+    function getCartTotals() {
+      const subtotal = cart.reduce((acc, item) => acc + item.precio * item.cantidad, 0);
+      const totalCount = cart.reduce((acc, item) => acc + item.cantidad, 0);
+      const envio = subtotal > 0 ? DATOS_NEGOCIO.costoEnvio : 0;
+      const total = subtotal + envio;
+      return { subtotal, envio, total, totalCount };
+    }
+
+    function renderCart() {
+      const { subtotal, envio, total, totalCount } = getCartTotals();
+
+      document.getElementById("cartCountBadge").textContent = totalCount;
+      document.getElementById("mobileCartLabel").textContent = `Ver mi pedido (${totalCount})`;
+      document.getElementById("mobileCartTotal").textContent = formatMXN(total);
+
+      // Barra de progreso a envío gratis (Envío gratis real en Oasis Pizza)
+      const progressBar = document.getElementById("shippingProgressBar");
+      const progressText = document.getElementById("shippingProgressText");
+      if (totalCount === 0) {
+        progressBar.style.width = "0%";
+        progressText.textContent = "🛵 Agrega productos · ¡Servicio a domicilio GRATIS!";
+      } else {
+        progressBar.style.width = "100%";
+        progressText.textContent = "🎉 ¡Tienes servicio a domicilio GRATIS incluido!";
+      }
+
+      const container = document.getElementById("cartItemsContainer");
+      if (cart.length === 0) {
+        container.innerHTML = `<div class="cart-empty">Tu carrito está vacío.<br/>Elige tu pizza o paquete favorito para empezar.</div>`;
+      } else {
+        container.innerHTML = cart
+          .map(
+            (item) => `
+            <div class="cart-row">
+              <div class="cart-row-top">
+                <div>
+                  <div class="cart-item-name">${item.nombre}</div>
+                  <div class="cart-item-size">${item.tamano} · ${formatMXN(item.precio)} c/u</div>
+                </div>
+                <div class="cart-item-subtotal">${formatMXN(item.precio * item.cantidad)}</div>
+              </div>
+              <div class="cart-row-actions">
+                <div class="qty-controls">
+                  <button type="button" class="qty-btn" data-cart-action="dec" data-key="${item.key}" aria-label="Restar uno">−</button>
+                  <span class="qty-val">${item.cantidad}</span>
+                  <button type="button" class="qty-btn" data-cart-action="inc" data-key="${item.key}" aria-label="Sumar uno">+</button>
+                </div>
+                <button type="button" class="btn-remove" data-cart-action="remove" data-key="${item.key}">Quitar</button>
+              </div>
+            </div>
+          `
+          )
+          .join("");
+      }
+
+      document.getElementById("subtotalText").textContent = formatMXN(subtotal);
+      document.getElementById("shippingText").textContent =
+        envio === 0 ? "Gratis ($0)" : formatMXN(envio);
+      document.getElementById("totalText").textContent = formatMXN(total);
+
+      document.getElementById("sendWhatsappBtn").disabled = cart.length === 0;
+    }
+
+    function openMobileCart(open) {
+      document.getElementById("cartAside").classList.toggle("open", open);
+      document.getElementById("cartBackdrop").classList.toggle("open", open);
+    }
+
+    function sendOrderViaWhatsApp() {
+      if (cart.length === 0) return;
+
+      const name = document.getElementById("clientName").value.trim();
+      const address = document.getElementById("clientAddress").value.trim();
+      const notes = document.getElementById("orderNotes").value.trim();
+      const payment = document.getElementById("paymentMethod").value;
+      const errorEl = document.getElementById("checkoutError");
+
+      if (!name) {
+        errorEl.textContent = "Por favor escribe tu nombre para el pedido.";
+        errorEl.style.display = "block";
+        document.getElementById("clientName").focus();
+        return;
+      }
+
+      if (deliveryMode === "A domicilio" && !address) {
+        errorEl.textContent = "Por favor escribe tu dirección de entrega.";
+        errorEl.style.display = "block";
+        document.getElementById("clientAddress").focus();
+        return;
+      }
+
+      errorEl.style.display = "none";
+
+      const { subtotal, envio, total } = getCartTotals();
+
+      const lines = [
+        "🍕 *NUEVO PEDIDO - OASIS PIZZA*",
+        "",
+        "*Detalle del pedido:*"
+      ];
+
+      cart.forEach((item) => {
+        lines.push(
+          `• ${item.cantidad}x ${item.nombre} (${item.tamano}) - ${formatMXN(item.precio * item.cantidad)} (${formatMXN(item.precio)} c/u)`
+        );
+      });
+
+      lines.push("");
+      lines.push(`*Subtotal:* ${formatMXN(subtotal)}`);
+      lines.push(`*Envío:* ${envio === 0 ? "Gratis ($0)" : formatMXN(envio)}`);
+      lines.push(`*Total:* ${formatMXN(total)}`);
+      lines.push("");
+      lines.push(`*Entrega:* ${deliveryMode}`);
+      lines.push(`*Cliente:* ${name}`);
+      if (deliveryMode === "A domicilio") {
+        lines.push(`*Dirección:* ${address}`);
+      } else {
+        lines.push(`*Sucursal:* ${DATOS_NEGOCIO.direccion}`);
+      }
+      lines.push(`*Pago:* ${payment}`);
+      if (notes) {
+        lines.push(`*Indicaciones / Especialidades:* ${notes}`);
+      }
+
+      const summaryShort = cart
+        .map((i) => `${i.cantidad}x ${i.nombre} (${i.tamano})`)
+        .join(", ");
+
+      // Activar y abrir automáticamente el panel de seguimiento (CAMBIO 2)
+      openMobileCart(false);
+      startOrderTracking(summaryShort, total, deliveryMode);
+
+      const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
+      window.open(waUrl, "_blank", "noopener");
+    }
+
+    // =========================================================
+    // CAMBIO 1: ASISTENTE EN BURBUJA FLOTANTE (700ms "Escribiendo...")
+    // =========================================================
+    const FAQ_DATA = {
+      entrega: {
+        question: "¿Cuál es el tiempo de entrega?",
+        answer:
+          "Nuestro tiempo de entrega es de 60 min aprox. ¡Y el servicio a domicilio es GRATIS! Al enviar tu pedido te confirmamos al instante por WhatsApp (294 116 9216)."
+      },
+      promo: {
+        question: "¿Qué promociones tienen?",
+        answer:
+          "¡Tenemos 2x1 TODOS LOS DÍAS en nuestras 19 Especialidades! Además: Promo del Día a $184 (Mediana + orilla de queso + Pepsi 1.5 L), Grande 1 ingrediente + orilla de queso + Pepsi 1.5 L a $229, Familiar orilla queso crema a $249, Pizza de Corazón + Refresco 2 L a $259, Pizza Barra + Refresco 2 L a $269, 2 Grandes + Refresco 2 L a $329 y Mega Oasis + Refresco 2 L a $389."
+      },
+      familiar: {
+        question: "¿Cuánto cuesta la pizza Familiar?",
+        answer:
+          "La pizza Familiar (40 cm · 12 rebanadas) cuesta $389 en Especialidades y aplica al 2x1 todos los días. También tenemos la Promoción 4: 1 Pizza Familiar con orilla rellena de queso crema y ajonjolí (1 a 2 especialidades, no aplica 2x1) por $249."
+      },
+      envio: {
+        question: "¿Cuánto cuesta el envío?",
+        answer:
+          "¡El servicio a domicilio es GRATIS ($0)! O si prefieres pasar a recoger o comer en nuestro servicio de mesa, estamos en Calle Constitución esquina Hidalgo #16-B, Col. Modelo, Río Blanco, Ver."
+      },
+      horario: {
+        question: "¿Cuál es su horario?",
+        answer:
+          "Abrimos TODOS LOS DÍAS de 12:00 PM a 10:30 PM."
+      }
+    };
+
+    let assistantTyping = false;
+
+    function handleFaqClick(faqKey) {
+      if (assistantTyping || !FAQ_DATA[faqKey]) return;
+      const item = FAQ_DATA[faqKey];
+      const chatBox = document.getElementById("chatMessages");
+
+      const userBubble = document.createElement("div");
+      userBubble.className = "chat-bubble user";
+      userBubble.textContent = item.question;
+      chatBox.appendChild(userBubble);
+
+      const typingBubble = document.createElement("div");
+      typingBubble.className = "chat-bubble bot typing";
+      typingBubble.textContent = "Escribiendo...";
+      chatBox.appendChild(typingBubble);
+      chatBox.scrollTop = chatBox.scrollHeight;
+
+      assistantTyping = true;
+      setTimeout(() => {
+        typingBubble.className = "chat-bubble bot";
+        typingBubble.textContent = item.answer;
+        chatBox.scrollTop = chatBox.scrollHeight;
+        assistantTyping = false;
+      }, 700);
+    }
+
+    // =========================================================
+    // CAMBIO 2: SEGUIMIENTO EN BURBUJA FLOTANTE (5 etapas, 5s, -8 min ETA)
+    // =========================================================
+    function renderTracker() {
+      const stepsList = document.getElementById("trackerStepsList");
+      stepsList.innerHTML = TRACKER_STAGES.map((stageName, idx) => {
+        let cls = "";
+        let symbol = idx + 1;
+        if (idx < trackerIndex) {
+          cls = "done";
+          symbol = "✓";
+        } else if (idx === trackerIndex) {
+          cls = trackerIndex === TRACKER_STAGES.length - 1 ? "done" : "current";
+          symbol = trackerIndex === TRACKER_STAGES.length - 1 ? "✓" : idx + 1;
+        }
+        return `
+          <li class="tracker-step ${cls}">
+            <span class="step-bullet">${symbol}</span>
+            <span>${stageName}</span>
+          </li>
+        `;
+      }).join("");
+
+      const etaEl = document.getElementById("trackerEtaValue");
+      const subEl = document.getElementById("trackerStageSubtitle");
+      const simBtn = document.getElementById("simulateAdvanceBtn");
+
+      if (trackerIndex >= TRACKER_STAGES.length - 1) {
+        etaEl.textContent = "¡Ya llegó!";
+        etaEl.classList.add("arrived");
+        subEl.textContent = "Etapa 5 de 5 · Entregado";
+        simBtn.textContent = "✓ Pedido entregado (Reiniciar simulación)";
+        simBtn.disabled = false;
+      } else {
+        etaEl.textContent = `${Math.max(0, trackerEta)} min`;
+        etaEl.classList.remove("arrived");
+        subEl.textContent = `Etapa ${trackerIndex + 1} de 5 · ${TRACKER_STAGES[trackerIndex]}`;
+        if (!trackerInterval) {
+          simBtn.textContent = "▶ Simular avance (cada 5s)";
+          simBtn.disabled = false;
+        }
+      }
+    }
+
+    function startOrderTracking(summaryText, totalAmount, mode) {
+      if (trackerInterval) {
+        clearInterval(trackerInterval);
+        trackerInterval = null;
+      }
+      trackerIndex = 0;
+      trackerEta = 60;
+      document.getElementById("trackerOrderSummary").innerHTML =
+        `<strong>Pedido activo (${mode}):</strong> ${summaryText} · <strong>Total: ${formatMXN(totalAmount)}</strong>`;
+      document.getElementById("trackerDot").classList.add("active");
+      renderTracker();
+
+      document.getElementById("assistantPanel").classList.remove("open");
+      document.getElementById("trackerPanel").classList.add("open");
+    }
+
+    function runTrackerSimulation() {
+      const simBtn = document.getElementById("simulateAdvanceBtn");
+
+      // Si ya había terminado, reiniciamos desde Etapa 1 (60 min)
+      if (trackerIndex >= TRACKER_STAGES.length - 1) {
+        trackerIndex = 0;
+        trackerEta = 60;
+        renderTracker();
+      }
+
+      if (trackerInterval) return;
+
+      simBtn.disabled = true;
+      simBtn.textContent = "⏳ Simulando avance cada 5 segundos...";
+      document.getElementById("trackerDot").classList.add("active");
+
+      trackerInterval = setInterval(() => {
+        if (trackerIndex < TRACKER_STAGES.length - 1) {
+          trackerIndex += 1;
+          trackerEta = Math.max(0, trackerEta - 8);
+          renderTracker();
+        }
+        if (trackerIndex >= TRACKER_STAGES.length - 1) {
+          clearInterval(trackerInterval);
+          trackerInterval = null;
+          renderTracker();
+        }
+      }, 5000);
+    }
+
+    // =========================================================
+    // EVENT LISTENERS
+    // =========================================================
+    document.addEventListener("DOMContentLoaded", () => {
+      renderMenu();
+      renderCart();
+      renderTracker();
+
+      // Filtros por categoría
+      document.getElementById("categoryTabs").addEventListener("click", (e) => {
+        const btn = e.target.closest(".cat-btn");
+        if (!btn) return;
+        setCategory(btn.dataset.cat);
+      });
+
+      // Buscador por nombre
+      const searchInput = document.getElementById("searchInput");
+      const searchClear = document.getElementById("searchClear");
+      searchInput.addEventListener("input", () => {
+        searchQuery = searchInput.value;
+        searchClear.classList.toggle("visible", searchQuery.length > 0);
+        renderMenu();
+      });
+      searchClear.addEventListener("click", () => {
+        searchInput.value = "";
+        searchQuery = "";
+        searchClear.classList.remove("visible");
+        renderMenu();
+      });
+
+      // Delegación en tarjetas y listas compactas
+      document.getElementById("menuColumn").addEventListener("click", (e) => {
+        const sizeBtn = e.target.closest("[data-action='select-size']");
+        if (sizeBtn) {
+          const prodId = sizeBtn.dataset.id;
+          const sizeKey = sizeBtn.dataset.size;
+          selectedSizes[prodId] = sizeKey;
+
+          const card = sizeBtn.closest(".pizza-card");
+          card.querySelectorAll(".size-opt").forEach((b) => {
+            b.classList.toggle("selected", b.dataset.size === sizeKey);
+          });
+          const szObj = getSizeObj(sizeKey);
+          const priceEl = document.getElementById(`price-${prodId}`);
+          if (priceEl) {
+            priceEl.innerHTML = `${formatMXN(szObj.price)} <small>MXN</small>`;
+          }
+          return;
+        }
+
+        const addCardBtn = e.target.closest("[data-action='add-card']");
+        if (addCardBtn) {
+          const prodId = addCardBtn.dataset.id;
+          const prod = PRODUCTOS_TARJETAS.find((p) => p.id === prodId);
+          if (!prod) return;
+
+          if (prod.tieneTamanos) {
+            const szKey = selectedSizes[prod.id] || "Grande";
+            const szObj = getSizeObj(szKey);
+            addToCart({
+              key: `${prod.id}__${szObj.key}`,
+              nombre: prod.nombre,
+              tamano: `${szObj.label} (${szObj.spec})`,
+              precio: szObj.price
+            });
+          } else {
+            addToCart({
+              key: `${prod.id}__paquete`,
+              nombre: prod.nombre,
+              tamano: prod.presentacion,
+              precio: prod.precioFijo
+            });
+          }
+
+          const prevText = addCardBtn.textContent;
+          addCardBtn.textContent = "¡Agregado!";
+          addCardBtn.classList.add("added");
+          setTimeout(() => {
+            addCardBtn.textContent = prevText;
+            addCardBtn.classList.remove("added");
+          }, 650);
+          return;
+        }
+
+        const addCompactBtn = e.target.closest("[data-action='add-compact']");
+        if (addCompactBtn) {
+          const id = addCompactBtn.dataset.id;
+          const type = addCompactBtn.dataset.type;
+          const source = type === "extra" ? EXTRAS_MENU : BEBIDAS_MENU;
+          const item = source.find((x) => x.id === id);
+          if (!item) return;
+
+          addToCart({
+            key: `${type}__${item.id}`,
+            nombre: item.nombre,
+            tamano: item.tamaño || "Individual",
+            precio: item.precio
+          });
+
+          addCompactBtn.textContent = "✓";
+          addCompactBtn.classList.add("added");
+          setTimeout(() => {
+            addCompactBtn.textContent = "+";
+            addCompactBtn.classList.remove("added");
+          }, 650);
+        }
+      });
+
+      // Controles dentro del carrito (+ / - / Quitar)
+      document.getElementById("cartItemsContainer").addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-cart-action]");
+        if (!btn) return;
+        const action = btn.dataset.cartAction;
+        const key = btn.dataset.key;
+        if (action === "inc") changeQty(key, 1);
+        if (action === "dec") changeQty(key, -1);
+        if (action === "remove") removeItem(key);
+      });
+
+      // Abrir / cerrar carrito móvil
+      document.getElementById("openCartMobile").addEventListener("click", () => openMobileCart(true));
+      document.getElementById("closeCartMobile").addEventListener("click", () => openMobileCart(false));
+      document.getElementById("cartBackdrop").addEventListener("click", () => openMobileCart(false));
+
+      // Selector A domicilio / Paso a recoger
+      document.getElementById("deliveryModeGroup").addEventListener("click", (e) => {
+        const btn = e.target.closest(".seg-btn");
+        if (!btn) return;
+        deliveryMode = btn.dataset.delivery;
+        document.querySelectorAll("#deliveryModeGroup .seg-btn").forEach((b) => {
+          b.classList.toggle("active", b === btn);
+        });
+        const isDelivery = deliveryMode === "A domicilio";
+        document.getElementById("addressGroup").style.display = isDelivery ? "block" : "none";
+        document.getElementById("pickupNote").style.display = isDelivery ? "none" : "block";
+      });
+
+      // Enviar por WhatsApp
+      document.getElementById("sendWhatsappBtn").addEventListener("click", sendOrderViaWhatsApp);
+
+      // Burbuja Asistente (Cambio 1)
+      const assistantPanel = document.getElementById("assistantPanel");
+      const trackerPanel = document.getElementById("trackerPanel");
+
+      document.getElementById("fabAssistant").addEventListener("click", () => {
+        const willOpen = !assistantPanel.classList.contains("open");
+        trackerPanel.classList.remove("open");
+        assistantPanel.classList.toggle("open", willOpen);
+      });
+      document.getElementById("closeAssistantBtn").addEventListener("click", () => {
+        assistantPanel.classList.remove("open");
+      });
+      document.getElementById("faqChips").addEventListener("click", (e) => {
+        const chip = e.target.closest(".faq-chip");
+        if (!chip) return;
+        handleFaqClick(chip.dataset.faq);
+      });
+
+      // Burbuja Seguimiento (Cambio 2)
+      document.getElementById("fabTracker").addEventListener("click", () => {
+        const willOpen = !trackerPanel.classList.contains("open");
+        assistantPanel.classList.remove("open");
+        trackerPanel.classList.toggle("open", willOpen);
+      });
+      document.getElementById("closeTrackerBtn").addEventListener("click", () => {
+        trackerPanel.classList.remove("open");
+      });
+      document.getElementById("simulateAdvanceBtn").addEventListener("click", runTrackerSimulation);
+    });
+  </script>
+</body>
+
+</html>
