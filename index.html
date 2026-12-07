@@ -1820,15 +1820,15 @@
       </div>
 
       <div class="tracker-order-summary" id="trackerOrderSummary">
-        Aún no has enviado tu pedido por WhatsApp. Arma tu carrito o usa "Simular avance" para probar el rastreo.
+        Aún no has enviado tu pedido por WhatsApp. Arma tu carrito y envíalo, te avisaremos por WhatsApp en cada etapa.
       </div>
 
       <ul class="tracker-steps" id="trackerStepsList">
         <!-- Se renderiza dinámicamente -->
       </ul>
 
-      <button type="button" class="btn-simulate" id="simulateAdvanceBtn">
-        ▶ Simular avance (cada 5s)
+      <button type="button" class="btn-simulate" id="simulateAdvanceBtn" style="display:none">
+        ▶ Avanzar pedido (solo dueño)
       </button>
     </div>
   </section>
@@ -2625,14 +2625,14 @@
         etaEl.textContent = "¡Ya llegó!";
         etaEl.classList.add("arrived");
         subEl.textContent = "Etapa 5 de 5 · Entregado";
-        simBtn.textContent = "✓ Pedido entregado (Reiniciar simulación)";
+        simBtn.textContent = "✓ Pedido entregado (Reiniciar)";
         simBtn.disabled = false;
       } else {
         etaEl.textContent = `${Math.max(0, trackerEta)} min`;
         etaEl.classList.remove("arrived");
         subEl.textContent = `Etapa ${trackerIndex + 1} de 5 · ${TRACKER_STAGES[trackerIndex]}`;
         if (!trackerInterval) {
-          simBtn.textContent = "▶ Simular avance (cada 5s)";
+          simBtn.textContent = "▶ Avanzar pedido (solo dueño)";
           simBtn.disabled = false;
         }
       }
@@ -2667,7 +2667,7 @@
       if (trackerInterval) return;
 
       simBtn.disabled = true;
-      simBtn.textContent = "⏳ Simulando avance cada 5 segundos...";
+      simBtn.textContent = "⏳ Avanzando cada 5 segundos...";
       document.getElementById("trackerDot").classList.add("active");
 
       trackerInterval = setInterval(() => {
@@ -2688,6 +2688,11 @@
     // EVENT LISTENERS
     // =========================================================
     document.addEventListener("DOMContentLoaded", () => {
+      // El botón de avance solo lo ve el dueño, con ?dueno=1 en el link.
+      // Para el cliente no aparece nada de "simular".
+      if (new URLSearchParams(window.location.search).get("dueno") === "1") {
+        document.getElementById("simulateAdvanceBtn").style.display = "";
+      }
       renderMenu();
       renderCart();
       renderTracker();
